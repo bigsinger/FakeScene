@@ -1,0 +1,38 @@
+{
+  "format": "fakescene",
+  "version": 1,
+  "name": "周末露营计划",
+  "active": "wechat",
+  "scenes": {
+    "wechat": {
+      "title": "林小满",
+      "me": "我",
+      "time": "10:32",
+      "device": "ios",
+      "dark": false,
+      "messages": [
+        {
+          "id": "m1",
+          "by": "peer",
+          "type": "text",
+          "text": "周六去露营吗？",
+          "time": "10:24"
+        },
+        {
+          "id": "m2",
+          "by": "me",
+          "type": "text",
+          "text": "好呀，我带相机。",
+          "time": "10:27"
+        },
+        {
+          "id": "m3",
+          "by": "peer",
+          "type": "image",
+          "src": "camp",
+          "time": "10:28"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.[mM][dD] text eol=lf
+*.markdown text eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.jpg binary
+*.png binary
+*.webm binary
+*.mp4 binary
+*.zip binary

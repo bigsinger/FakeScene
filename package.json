@@ -1,0 +1,44 @@
+{
+  "name": "fakescene",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests",
+    "test": "vitest run tests/unit",
+    "test:e2e": "playwright test",
+    "build": "npm run typecheck && vite build && node scripts/notices.mjs",
+    "package": "node scripts/package.mjs",
+    "preview": "vite preview",
+    "schema": "tsx scripts/schema.ts"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.577.0",
+    "zod": "^4.3.6",
+    "fflate": "^0.8.2",
+    "idb": "^8.0.3",
+    "mediabunny": "^1.37.0",
+    "@noble/hashes": "^2.0.1"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/node": "^22",
+    "@vitejs/plugin-react": "^5",
+    "vite": "^7",
+    "tsx": "^4",
+    "vitest": "^4",
+    "@playwright/test": "1.58.2",
+    "pngjs": "^7",
+    "@types/pngjs": "^6",
+    "eslint": "^9",
+    "@eslint/js": "^9",
+    "typescript-eslint": "^8",
+    "prettier": "^3"
+  }
+}

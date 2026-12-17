@@ -1,0 +1,18 @@
+{
+  "synthetic": true,
+  "projectId": "8064dac1-ab20-4c05-a79d-d66c1e4fa205",
+  "revision": 2,
+  "templateId": "wechat",
+  "templateVersion": "1.0",
+  "device": "ios",
+  "theme": "light",
+  "scale": 2,
+  "scrollAnchor": 0,
+  "renderVersion": "1.0",
+  "font": "\"Segoe UI\",\"PingFang SC\",\"Microsoft YaHei\",\"Noto Sans CJK SC\",Arial,sans-serif",
+  "mode": "screen",
+  "contentSha256": "44770981d0458abd4dff250da31e3b4022e3f767b744ec45c30213824a32b15a",
+  "createdAt": "2026-12-17T06:51:46.318Z",
+  "outputSha256": "747b9e341824c4b0a13e64c7891c616b00f5d3373a22a9a0719505dd6ecad9fe",
+  "pages": []
+}

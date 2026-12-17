@@ -1,0 +1,16 @@
+[
+  {
+    "channel": "chrome",
+    "version": "159.0.8154.59",
+    "width": 824,
+    "height": 1784,
+    "sha256": "96a2c36d8934fecb8d9a9eda79f5c208ee02ececb93476973c4136ee1394efd0"
+  },
+  {
+    "channel": "msedge",
+    "version": "159.0.4402.55",
+    "width": 824,
+    "height": 1784,
+    "sha256": "96a2c36d8934fecb8d9a9eda79f5c208ee02ececb93476973c4136ee1394efd0"
+  }
+]

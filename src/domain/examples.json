@@ -1,0 +1,265 @@
+{
+  "format": "fakescene",
+  "version": 1,
+  "name": "周末露营计划",
+  "active": "wechat",
+  "scenes": {
+    "wechat": {
+      "title": "林小满",
+      "me": "我",
+      "time": "10:32",
+      "device": "ios",
+      "dark": false,
+      "messages": [
+        {
+          "id": "m1",
+          "by": "peer",
+          "time": "10:24",
+          "type": "text",
+          "text": "这周末去露营吧？我发现了一个湖边营地，风景特别好！"
+        },
+        {
+          "id": "m2",
+          "by": "me",
+          "time": "10:27",
+          "type": "text",
+          "text": "哇！听起来不错，有照片吗？"
+        },
+        {
+          "id": "m3",
+          "by": "peer",
+          "time": "10:28",
+          "type": "image",
+          "src": "camp"
+        },
+        {
+          "id": "m4",
+          "by": "peer",
+          "time": "10:30",
+          "type": "text",
+          "text": "我们可以周六一早出发，晚上在湖边搭帐篷、看星星。"
+        },
+        {
+          "id": "m5",
+          "by": "me",
+          "time": "10:32",
+          "type": "text",
+          "text": "好呀，我来准备睡袋和食材。记得带上你的相机！"
+        }
+      ]
+    },
+    "whatsapp": {
+      "title": "林小满",
+      "me": "我",
+      "time": "10:32",
+      "device": "ios",
+      "dark": false,
+      "messages": [
+        {
+          "id": "m1",
+          "by": "peer",
+          "time": "10:24",
+          "type": "text",
+          "text": "这周末去露营吧？我发现了一个湖边营地，风景特别好！"
+        },
+        {
+          "id": "m2",
+          "by": "me",
+          "time": "10:27",
+          "type": "text",
+          "text": "哇！听起来不错，有照片吗？"
+        },
+        {
+          "id": "m3",
+          "by": "peer",
+          "time": "10:28",
+          "type": "image",
+          "src": "camp"
+        },
+        {
+          "id": "m4",
+          "by": "peer",
+          "time": "10:30",
+          "type": "text",
+          "text": "我们可以周六一早出发，晚上在湖边搭帐篷、看星星。"
+        },
+        {
+          "id": "m5",
+          "by": "me",
+          "time": "10:32",
+          "type": "text",
+          "text": "好呀，我来准备睡袋和食材。记得带上你的相机！"
+        }
+      ]
+    },
+    "telegram": {
+      "title": "林小满",
+      "me": "我",
+      "time": "10:32",
+      "device": "ios",
+      "dark": false,
+      "messages": [
+        {
+          "id": "m1",
+          "by": "peer",
+          "time": "10:24",
+          "type": "text",
+          "text": "这周末去露营吧？我发现了一个湖边营地，风景特别好！"
+        },
+        {
+          "id": "m2",
+          "by": "me",
+          "time": "10:27",
+          "type": "text",
+          "text": "哇！听起来不错，有照片吗？"
+        },
+        {
+          "id": "m3",
+          "by": "peer",
+          "time": "10:28",
+          "type": "image",
+          "src": "camp"
+        },
+        {
+          "id": "m4",
+          "by": "peer",
+          "time": "10:30",
+          "type": "text",
+          "text": "我们可以周六一早出发，晚上在湖边搭帐篷、看星星。"
+        },
+        {
+          "id": "m5",
+          "by": "me",
+          "time": "10:32",
+          "type": "text",
+          "text": "好呀，我来准备睡袋和食材。记得带上你的相机！"
+        }
+      ]
+    },
+    "imessage": {
+      "title": "林小满",
+      "me": "我",
+      "time": "10:32",
+      "device": "ios",
+      "dark": false,
+      "messages": [
+        {
+          "id": "m1",
+          "by": "peer",
+          "time": "10:24",
+          "type": "text",
+          "text": "这周末去露营吧？我发现了一个湖边营地，风景特别好！"
+        },
+        {
+          "id": "m2",
+          "by": "me",
+          "time": "10:27",
+          "type": "text",
+          "text": "哇！听起来不错，有照片吗？"
+        },
+        {
+          "id": "m3",
+          "by": "peer",
+          "time": "10:28",
+          "type": "image",
+          "src": "camp"
+        },
+        {
+          "id": "m4",
+          "by": "peer",
+          "time": "10:30",
+          "type": "text",
+          "text": "我们可以周六一早出发，晚上在湖边搭帐篷、看星星。"
+        },
+        {
+          "id": "m5",
+          "by": "me",
+          "time": "10:32",
+          "type": "text",
+          "text": "好呀，我来准备睡袋和食材。记得带上你的相机！"
+        }
+      ]
+    },
+    "chatgpt": {
+      "title": "ChatGPT",
+      "me": "我",
+      "time": "10:32",
+      "device": "ios",
+      "dark": false,
+      "messages": [
+        {
+          "id": "m1",
+          "by": "me",
+          "time": "10:24",
+          "type": "text",
+          "text": "帮我列一份周末湖边露营的清单。"
+        },
+        {
+          "id": "m2",
+          "by": "peer",
+          "time": "10:25",
+          "type": "text",
+          "text": "两人一晚，轻装出发。建议按使用场景打包：\n\n• 住宿：帐篷、睡袋、防潮垫\n• 餐食：饮用水、便携炉具、食材\n• 照明：头灯、营灯、充电宝\n• 清洁：垃圾袋、纸巾"
+        },
+        {
+          "id": "m3",
+          "by": "me",
+          "time": "10:26",
+          "type": "text",
+          "text": "再加上拍照用的设备。"
+        },
+        {
+          "id": "m4",
+          "by": "peer",
+          "time": "10:27",
+          "type": "text",
+          "text": "把相机、备用电池和小三脚架单独装进防水袋，放在容易拿取的位置。"
+        }
+      ]
+    },
+    "moments": {
+      "title": "林小满",
+      "me": "我",
+      "time": "10:32",
+      "device": "ios",
+      "dark": false,
+      "body": "把周末搬到湖边。\n风吹过松林，帐篷里装满阳光。",
+      "location": "松林湖 · 湖畔营地",
+      "likes": 128,
+      "comment": "下次一起去看日出吧！",
+      "photo": "camp"
+    },
+    "instagram": {
+      "title": "momo.outdoors",
+      "me": "我",
+      "time": "10:32",
+      "device": "ios",
+      "dark": false,
+      "body": "把周末搬到湖边。\n风吹过松林，帐篷里装满阳光。",
+      "location": "松林湖 · 湖畔营地",
+      "likes": 128,
+      "comment": "下次一起去看日出吧！",
+      "photo": "camp"
+    },
+    "mail": {
+      "title": "林小满",
+      "me": "我",
+      "time": "10:32",
+      "device": "ios",
+      "dark": false,
+      "address": "xiaoman@example.com",
+      "to": "studio@example.com",
+      "subject": "周末露营计划与集合时间",
+      "body": "你好，\n\n这周六早上八点，我们在公园北门集合，一起出发前往松林湖。\n\n营地已经预订好了。请记得带上睡袋、外套和相机，晚上湖边会有点凉。\n\n周六见！\n林小满"
+    },
+    "call": {
+      "title": "林小满",
+      "me": "我",
+      "time": "10:32",
+      "device": "ios",
+      "dark": false,
+      "phase": "incoming",
+      "duration": 42
+    }
+  }
+}

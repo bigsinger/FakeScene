@@ -1,0 +1,55 @@
+{
+  "synthetic": true,
+  "projectId": "4fade79d-ee08-4aab-aacb-c9360adfbaf4",
+  "revision": 1,
+  "templateId": "wechat",
+  "templateVersion": "1.0",
+  "device": "ios",
+  "theme": "light",
+  "scale": 2,
+  "scrollAnchor": 0,
+  "renderVersion": "1.0",
+  "font": "\"Segoe UI\",\"PingFang SC\",\"Microsoft YaHei\",\"Noto Sans CJK SC\",Arial,sans-serif",
+  "mode": "long",
+  "contentSha256": "15af5f2785a3af53b53675422a24b683b6c02967de9c2dc1d33879eb49ba9f2b",
+  "createdAt": "2026-12-17T06:52:24.712Z",
+  "outputSha256": "4878027e51508769a10c267a5a4db24ed0f107dd7c70327da09dae94aa223f34",
+  "pages": [
+    {
+      "index": 1,
+      "file": "page_001.png",
+      "width": 780,
+      "height": 1448,
+      "sha256": "bec22bd948961041896ccbd6c8ba8bfeff90d9049d86e6e758668ef612cf2b81",
+      "start": 0,
+      "end": 603
+    },
+    {
+      "index": 2,
+      "file": "page_002.png",
+      "width": 780,
+      "height": 7530,
+      "sha256": "831ec4f2cbbadff807cff50f6c2e50b234248a8e25ead218b7e18825aeb30f16",
+      "start": 603,
+      "end": 4346
+    },
+    {
+      "index": 3,
+      "file": "page_003.png",
+      "width": 780,
+      "height": 8176,
+      "sha256": "f8c45f527fdd7e131d6fcd23b81cca1f061d10b74b1438f8fae5a129a15028c7",
+      "start": 4346,
+      "end": 8412
+    },
+    {
+      "index": 4,
+      "file": "page_004.png",
+      "width": 780,
+      "height": 842,
+      "sha256": "648eebecc52e5da774361a5133fde31b848152568e158bfa6f119b9adece3b4a",
+      "start": 8412,
+      "end": 8736
+    }
+  ]
+}
