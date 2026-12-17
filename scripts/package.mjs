@@ -10,6 +10,7 @@ function collect(dir) {
   }
 }
 collect('dist')
+for (const name of ['Start-FakeScene.cmd', 'scripts/start.mjs']) files[name] = readFileSync(name)
 if (!files['index.html'] || !files['THIRD_PARTY_NOTICES.txt']) throw Error('Run npm run build first')
 const data = zipSync(files)
 const check = unzipSync(data)

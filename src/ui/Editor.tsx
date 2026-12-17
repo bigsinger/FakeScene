@@ -1,12 +1,25 @@
 import { useState } from 'react'
-import { Plus, Trash2, X } from 'lucide-react'
+import { ContactRound, Plus, Trash2, X } from 'lucide-react'
 import { phases, templates, uid, type Post, type Scene } from '../domain/model'
 import { studio } from '../state/studio'
 import { Field, ImagePicker, Select, Thumb, Tool } from './common'
+import { applyProfile } from '../domain/profiles'
+import { Profiles } from './Profiles'
 import { ChatEditor } from './ChatEditor'
 
 export function Editor({ scene: s }: { scene: Scene }) {
   const [look, show] = useState(false)
+  const [picking, choose] = useState(false)
+  const action =
+    s.type === 'chat'
+      ? s.people.length === 2
+        ? '替换对方的名称和头像，保留消息。'
+        : '将用户作为新成员加入群聊。'
+      : s.type === 'mail'
+        ? '替换发件人的名称和头像，保留邮箱地址。'
+        : s.type === 'call'
+          ? '替换联系人的名称和头像。'
+          : '替换发布人的名称和头像。'
   const id = studio.project.active,
     we = id === 'moments',
     chat = s.type === 'chat'
@@ -28,7 +41,21 @@ export function Editor({ scene: s }: { scene: Scene }) {
   return (
     <main>
       <div className="edit-head">
-        <h2>内容编辑</h2>
+        <div className="row">
+          <h2>内容编辑</h2>
+          <span className="grow" />
+          <button className="link" onClick={() => choose(true)}>
+            <ContactRound />
+            选择预置用户
+          </button>
+        </div>
+        {picking && (
+          <Profiles
+            action={action}
+            pick={(user) => studio.change((scene) => applyProfile(scene, user))}
+            close={() => choose(false)}
+          />
+        )}
         <div className="tabs">
           <button aria-pressed={!look} onClick={() => show(false)}>
             {label}内容
@@ -160,10 +187,22 @@ function PostImages({ post, moments }: { post: Post; moments: boolean }) {
   )
 }
 function Comments({ post }: { post: Post }) {
+  const [commentId, choose] = useState('')
   const change = (fn: (p: Post) => void, key?: string) => studio.change((s) => fn(s as Post), key)
   return (
     <>
       <h3>评论</h3>
+      {commentId && (
+        <Profiles
+          action="评论仅使用所选用户的名称。"
+          pick={(user) =>
+            change((p) => {
+              p.comments.find((c) => c.id === commentId)!.name = user.name
+            })
+          }
+          close={() => choose('')}
+        />
+      )}
       {post.comments.map((c, i) => (
         <div className="comment" key={c.id}>
           <div className="row">
@@ -191,6 +230,9 @@ function Comments({ post }: { post: Post }) {
                 })
               }}
             />
+            <Tool name={'选择评论用户 ' + (i + 1)} onClick={() => choose(c.id)}>
+              <ContactRound />
+            </Tool>
             <Tool
               name="删除评论"
               onClick={() =>

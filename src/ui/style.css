@@ -344,6 +344,81 @@ details:not([open]) summary svg {
   color: #52576b;
   gap: 10px;
 }
+.profile-nav {
+  padding: 14px 9px;
+}
+.profile-nav + .help {
+  padding: 14px 9px;
+}
+.profile-row {
+  min-width: 0;
+  gap: 4px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+.profile-row:last-child {
+  border: 0;
+}
+.profile-main {
+  display: flex;
+  flex: 1;
+  text-align: left;
+  padding: 5px 4px;
+  border-radius: 8px;
+  gap: 12px;
+}
+.profile-main:hover {
+  background: #f7f6ff;
+}
+.profile-main > span:not(.avatar) {
+  min-width: 0;
+  flex: 1;
+}
+.profile-main b,
+.profile-main small {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.profile-main svg {
+  color: var(--muted);
+}
+.profile-photo {
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+.profile-photo .avatar {
+  width: 58px;
+  height: 58px;
+}
+.add-profile {
+  margin-right: 16px;
+}
+.member .field {
+  flex: 1;
+}
+@media (max-width: 430px) {
+  .member {
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 10px;
+  }
+  .member .field {
+    min-width: 100px;
+    margin-bottom: 0;
+  }
+  .member .tool {
+    width: 26px;
+  }
+  .member .picker .btn {
+    padding: 0 5px;
+  }
+  .member .picker .btn svg {
+    display: none;
+  }
+}
 .help small {
   font-size: 11px;
 }

@@ -36,6 +36,10 @@ export function Modal({
     return () => {
       el.close()
       trigger?.focus({ preventScroll: true })
+      queueMicrotask(() => {
+        if (!document.querySelector('dialog[open]'))
+          library.collect([studio.project, ...studio.undo, ...studio.redo])
+      })
     }
   }, [])
   return (
@@ -43,6 +47,7 @@ export function Modal({
       ref={ref}
       aria-label={title}
       onCancel={(e) => {
+        e.stopPropagation()
         e.preventDefault()
         close()
       }}

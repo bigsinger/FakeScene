@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState, useSyncExternalStore } from 'react'
 import {
+  ContactRound,
   ChevronDown,
   CircleHelp,
   CloudCheck,
@@ -15,6 +16,7 @@ import { app, ids, templates, type Id } from '../domain/model'
 import { studio, conflict, memory, saved } from '../state/studio'
 import { library } from '../storage/assets'
 import { layout } from '../render/layout'
+import { Profiles } from './Profiles'
 import { Editor } from './Editor'
 import { Preview, type View } from './Preview'
 import { Projects, saveJSON } from './Projects'
@@ -25,7 +27,17 @@ const logos = import.meta.glob('../art/*.svg', { eager: true, query: '?url', imp
   string,
   string
 >
-function Navigation({ active, select, help }: { active: Id; select: (id: Id) => void; help: () => void }) {
+function Navigation({
+  active,
+  select,
+  help,
+  profiles,
+}: {
+  profiles: () => void
+  active: Id
+  select: (id: Id) => void
+  help: () => void
+}) {
   const [query, search] = useState('')
   const results = ids.filter((id) =>
     (id + ' ' + templates[id].label + ' ' + templates[id].aliases)
@@ -87,6 +99,10 @@ function Navigation({ active, select, help }: { active: Id; select: (id: Id) => 
           </div>
         )}
       </div>
+      <button className="help profile-nav" onClick={profiles}>
+        <ContactRound />
+        预置用户
+      </button>
       <button className="help" onClick={help}>
         <CircleHelp />
         使用帮助
@@ -209,6 +225,7 @@ export function App() {
       </header>
       <Navigation
         active={id}
+        profiles={() => open('profiles')}
         help={() => open('help')}
         select={async (key) => {
           if (key !== id) await studio.select(key)
@@ -255,6 +272,7 @@ export function App() {
           {toast}
         </div>
       )}
+      {dialog === 'profiles' && <Profiles close={close} />}
       {dialog === 'export' && <Export list={list} view={view} close={close} />}
       {['project', 'rename', 'copy'].includes(dialog) && (
         <Projects
@@ -267,6 +285,9 @@ export function App() {
           <h3>编辑模拟场景</h3>
           <p>
             选择模板，点消息编辑内容。拖动左侧手柄排序，或用右侧更多菜单移动、复制和删除。点击对话名称旁的成员图标可以改头像，微信添加第三人后转为群聊。
+          </p>
+          <p>
+            在「预置用户」中保存名称、备注和头像。内容编辑顶部可直接选用。要更换自己或特定群成员，请打开成员面板，点对应行的用户图标。已有场景保留选用时的资料。
           </p>
           <p>批量导入时，每行填写「时间 角色名：文本」，时间可以省略。脚本和消息使用北京时间。</p>
           <p>在手机预览里滚动或使用方向键查看长内容。所有操作仅在本地模拟。导出时保留底部标识。</p>

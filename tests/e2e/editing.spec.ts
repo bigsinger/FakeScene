@@ -39,7 +39,7 @@ test('AC06 · group, edit, reorder, quote, delete and re-import', async ({ page 
   await page.goto('/')
   await button(page, '成员与群聊').click()
   await button(page, '添加成员，转为群聊').click()
-  await page.getByLabel('成员 3').fill('小程')
+  await page.getByRole('textbox', { name: '成员 3', exact: true }).fill('小程')
   await button(page, '保存成员').click()
   await button(page, '编辑第 2 条消息').click()
   await page.getByLabel('发送人').selectOption({ label: '小程' })

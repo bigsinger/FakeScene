@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import {
+  ContactRound,
   ArrowDown,
   ArrowUp,
   Copy,
@@ -29,6 +30,8 @@ import {
   type Person,
 } from '../domain/model'
 import { dateTime, hm, nextTime, parseScript } from '../domain/script'
+import { assignMember } from '../domain/profiles'
+import { Profiles } from './Profiles'
 import { studio } from '../state/studio'
 import { library } from '../storage/assets'
 import { Field, ImagePicker, Modal, Select, Thumb, Tool, errorText, useDecoding, type Close } from './common'
@@ -399,6 +402,7 @@ function Batch({ s, close }: { s: Chat } & Close) {
 }
 function People({ s, we, close }: { s: Chat; we: boolean } & Close) {
   const decoding = useDecoding()
+  const [picker, choose] = useState<{ memberId?: string } | null>(null)
   const [people, set] = useState(s.people),
     [messages, change] = useState(s.messages)
   const [remove, target] = useState(''),
@@ -452,6 +456,12 @@ function People({ s, we, close }: { s: Chat; we: boolean } & Close) {
             value={p.name}
             set={(name) => replace(p.id, { name })}
           />
+          <Tool
+            name={p.isSelf ? '从预置用户选择自己' : '从预置用户选择成员 ' + (i + 1)}
+            onClick={() => choose({ memberId: p.id })}
+          >
+            <ContactRound />
+          </Tool>
           <ImagePicker title="头像" onPick={(avatarAssetId) => replace(p.id, { avatarAssetId })} />
           {!p.isSelf && people.length > 2 && (
             <Tool
@@ -466,6 +476,24 @@ function People({ s, we, close }: { s: Chat; we: boolean } & Close) {
           )}
         </div>
       ))}
+      {picker && (
+        <Profiles
+          action={picker.memberId ? '替换此成员的名称和头像，保留消息。' : '将预置用户添加为群成员。'}
+          pick={(user) => {
+            const next = structuredClone(people)
+            assignMember(next, user, picker.memberId)
+            set(next)
+            fail('')
+          }}
+          close={() => choose(null)}
+        />
+      )}
+      {we && !remove && (
+        <button className="link add-profile" disabled={people.length >= 30} onClick={() => choose({})}>
+          <ContactRound />
+          从预置用户添加
+        </button>
+      )}
       {remove ? (
         <div className="note">
           <Select
